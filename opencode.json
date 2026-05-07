@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "localrag": {
+      "type": "local",
+      "command": [
+        "python3",
+        "-m",
+        "localrag.cli",
+        "serve"
+      ],
+      "enabled": true,
+      "environment": {
+        "PYTHONPATH": "/Users/linhui/Documents/New project/localRAG",
+        "LOCALRAG_ROOT": "/Users/linhui/Documents/New project/localRAG",
+        "LOCALRAG_INDEX": "/Users/linhui/Documents/New project/localRAG/.localrag/index.json"
+      },
+      "timeout": 10000
+    }
+  }
+}
